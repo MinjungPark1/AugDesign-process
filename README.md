@@ -1,13 +1,14 @@
 # AugDesign — Project process journals
 
-The home page offers two project buttons:
+The home page links to the following projects.
 
 - **Project 1 process:** the existing Uber Redesign journal.
 - **Project 2 process:** First Shift / Shiftwise, including the interactive iPhone demo, at `project2/index.html`.
+- **Project 4 · Hospital AI Shortlist** — [Four-minute presentation and interactive prototype](project4/index.html).
 
 ## Publish with GitHub Pages
 
-Keep `index.html`, `style.css`, `app.js`, `.nojekyll`, and the entire `project2` folder at the repository root. In **Settings → Pages**, use **Deploy from a branch**, `main`, and `/(root)`. No build command is required.
+Keep `index.html`, `style.css`, `app.js`, `.nojekyll`, and the `project2` and `project4` folders at the repository root. In **Settings → Pages**, use **Deploy from a branch**, `main`, and `/(root)`. No build command is required.
 
 ## Update Project 2
 
